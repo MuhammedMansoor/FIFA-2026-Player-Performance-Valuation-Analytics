@@ -4,7 +4,7 @@ import numpy as np
 from matplotlib import pyplot as plt
 from sqlalchemy import create_engine,URL
 import seaborn as sns
-df=pd.read_csv(r"C:\Users\mcheranakandy\Downloads\fifa2026_player_performance_clean.csv")
+df=pd.read_csv(r"xxxx/fifa2026_player_performance_clean.csv")
 
 #Which columns contain missing values (NaN), and what percentage of totalrecords do they represent?
 total_records=len(df)
